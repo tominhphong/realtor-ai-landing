@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoPostForMe — AI Đăng Bài Tự Động Cho Realtor</title>
+    <meta name="description"
+        content="Nền tảng AI tạo content bất động sản tự động trên 13 nền tảng MXH. Chỉ $9.99/tháng. Được thiết kế cho Realtor.">
+    <meta property="og:title" content="AutoPostForMe — AI Đăng Bài Tự Động">
+    <meta property="og:description" content="Từ 0 bài → 150 bài/tháng trên 13 nền tảng. Tự động 100%.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Analytics 4 -->
+    <!-- TODO: Thay G-XXXXXXXXXX bằng GA4 Measurement ID của anh -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+    <!-- Facebook Pixel -->
+    <!-- TODO: Thay YOUR_PIXEL_ID bằng Facebook Pixel ID -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            }; if (!f._fbq) f._fbq = n;
+            n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s)
+        }(window,
+            document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', 'YOUR_PIXEL_ID');
+        fbq('track', 'PageView');
+    </script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="nav-logo">Auto<span>Post</span>ForMe</a>
+            <div class="nav-links" id="navLinks">
+                <a href="#features">Tính Năng</a>
+                <a href="#comparison">So Sánh</a>
+                <a href="#how-it-works">Cách Hoạt Động</a>
+                <a href="#pricing">Bảng Giá</a>
+                <a href="#faq">FAQ</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="container hero-content">
+            <span class="badge badge-gold">🚀 Early Bird — Chỉ 10 Suất Đầu Tiên</span>
+            <h1 class="display" style="margin-top:20px">
+                Thương Hiệu Cá Nhân Của Bạn<br>Đang Ở Đâu?
+                <br><span class="highlight">AI Sẽ Xây Dựng Nó.</span>
+            </h1>
+            <p class="body-lg">Nền tảng AI tạo content bất động sản tự động — đăng lên <strong>13 nền tảng MXH</strong>
+                mỗi ngày. Được thiết kế riêng cho Realtor.</p>
+            <div class="hero-cta">
+                <a href="#signup" class="btn btn-primary">🚀 Bắt Đầu Ngay</a>
+                <a href="#video-demo" class="btn btn-secondary">Xem Demo 60 Giây ▶</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number" data-target="13">0</div>
+                    <div class="stat-label">Nền Tảng MXH</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-label">Bài/Tháng</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-target="0">0</div>
+                    <div class="stat-label">Phút/Ngày</div>
+                </div>
+            </div>
+            <div class="hero-image fade-in" style="margin-top:48px">
+                <img src="images/hero-dashboard.png" alt="AutoPostForMe AI Dashboard — tự động đăng bài lên 13 nền tảng"
+                    style="border-radius:var(--radius-lg);box-shadow:var(--card-shadow);max-width:700px;margin:0 auto">
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Demo -->
+    <section class="section section-alt" id="video-demo" style="padding:48px 0">
+        <div class="container" style="text-align:center">
+            <span class="badge badge-green">🎬 Demo</span>
+            <h2 class="h2" style="margin:16px 0 8px">Xem AutoPostForMe Hoạt Động Trong 60 Giây</h2>
+            <p style="color:var(--text-muted);margin-bottom:32px">Từ 0 bài → 13 nền tảng chỉ trong vài click</p>
+            <div class="fade-in" style="position:relative;max-width:700px;margin:0 auto;cursor:pointer"
+                onclick="alert('🎬 Video demo đang được chuẩn bị! Đăng ký Early Bird để nhận link demo đầy đủ.')">
+                <img src="images/video-demo.png" alt="AutoPostForMe Demo Video"
+                    style="width:100%;border-radius:var(--radius-lg);box-shadow:var(--card-shadow)">
+                <div
+                    style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80px;height:80px;background:rgba(255,255,255,0.9);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(0,0,0,0.3);transition:transform 0.3s">
+                    <div
+                        style="width:0;height:0;border-left:28px solid var(--accent-primary);border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:4px">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="section" id="social-proof" style="padding:40px 0">
+        <div class="container">
+            <div class="social-proof-bar fade-in"
+                style="display:flex;justify-content:center;gap:40px;flex-wrap:wrap;align-items:center">
+                <div style="text-align:center">
+                    <div
+                        style="font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--accent-primary)">
+                        🧪</div>
+                    <div style="font-size:0.85rem;color:var(--text-muted)">Pilot Program</div>
+                </div>
+                <div style="text-align:center">
+                    <div
+                        style="font-family:var(--font-display);font-size:1.5rem;font-weight:800;color:var(--accent-primary)">
+                        1,200+</div>
+                    <div style="font-size:0.85rem;color:var(--text-muted)">Bài đã tạo trong thử nghiệm</div>
+                </div>
+                <div style="text-align:center">
+                    <div
+                        style="font-family:var(--font-display);font-size:1.5rem;font-weight:800;color:var(--accent-primary)">
+                        13</div>
+                    <div style="font-size:0.85rem;color:var(--text-muted)">Nền tảng kết nối</div>
+                </div>
+                <div style="text-align:center">
+                    <div
+                        style="font-family:var(--font-display);font-size:1.5rem;font-weight:800;color:var(--accent-primary)">
+                        30+</div>
+                    <div style="font-size:0.85rem;color:var(--text-muted)">Phong cách content</div>
+                </div>
+                <div style="text-align:center">
+                    <div
+                        style="font-family:var(--font-display);font-size:1.5rem;font-weight:800;color:var(--accent-primary)">
+                        ⚡ 0 giây</div>
+                    <div style="font-size:0.85rem;color:var(--text-muted)">Thời gian setup</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pain Points -->
+    <section class="section section-alt" id="pain-points">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="badge badge-green">Vấn Đề</span>
+                <h2 class="h2">Bạn Đang Mất Khách Mỗi Ngày Vì Không Có Content</h2>
+                <p>Realtor khác đăng 5 bài/ngày trên 13 MXH. Còn bạn?</p>
+            </div>
+            <div class="features-grid">
+                <div class="card fade-in">
+                    <div class="feature-icon">😰</div>
+                    <h3>Không Có Thời Gian</h3>
+                    <p>2-3 giờ/ngày viết content, chỉnh hình, đăng bài. Thời gian đó lẽ ra để chốt deal.</p>
+                </div>
+                <div class="card fade-in">
+                    <div class="feature-icon">📉</div>
+                    <h3>MXH Chết Lặng</h3>
+                    <p>Facebook Page 0 bài, TikTok không có gì, Instagram bỏ hoang. Khách không biết bạn là ai.</p>
+                </div>
+                <div class="card fade-in">
+                    <div class="feature-icon">🤷</div>
+                    <h3>Không Biết Đăng Gì</h3>
+                    <p>Thiếu ý tưởng, không biết format nào hợp từng nền tảng, copy-paste một bài ra tất cả.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section" id="comparison">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="badge badge-gold">So Sánh</span>
+                <h2 class="h2">Có AI vs Không Có AI</h2>
+                <p>Xem sự khác biệt khi AutoPostForMe lo content cho bạn</p>
+            </div>
+            <div class="fade-in" style="overflow-x:auto">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Tiêu Chí</th>
+                            <th>❌ Không Có AI</th>
+                            <th>✅ Có AutoPostForMe</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Số bài/ngày</td>
+                            <td class="no-ai">0-1 bài (khi rảnh)</td>
+                            <td class="has-ai">3-5 bài tự động</td>
+                        </tr>
+                        <tr>
+                            <td>Nền tảng</td>
+                            <td class="no-ai">1-2 (copy-paste, không biết limit từng app)</td>
+                            <td class="has-ai">Auto-post 13 nền tảng, tối ưu riêng</td>
+                        </tr>
+                        <tr>
+                            <td>Thời gian/ngày</td>
+                            <td class="no-ai">2-3 giờ viết + chỉnh</td>
+                            <td class="has-ai">0 phút — set & forget</td>
+                        </tr>
+                        <tr>
+                            <td>Chất lượng</td>
+                            <td class="no-ai">Tự viết, không nhất quán</td>
+                            <td class="has-ai">AI viết + QA AI Agent kiểm duyệt</td>
+                        </tr>
+                        <tr>
+                            <td>Listing mới</td>
+                            <td class="no-ai">Chụp → viết caption → đăng tay</td>
+                            <td class="has-ai">AI tạo caption → auto-post 13 MXH</td>
+                        </tr>
+                        <tr>
+                            <td>Market update</td>
+                            <td class="no-ai">Tự Google, tự viết phân tích</td>
+                            <td class="has-ai">AI research real-time từ nguồn uy tín</td>
+                        </tr>
+                        <tr>
+                            <td>Consistency</td>
+                            <td class="no-ai">Bỏ cuộc sau 2 tuần</td>
+                            <td class="has-ai">365 ngày/năm, không ngừng</td>
+                        </tr>
+                        <tr>
+                            <td>Chi phí</td>
+                            <td class="no-ai">$0 nhưng mất 60-90h/tháng</td>
+                            <td class="has-ai">$9.99/tháng = ☕ 2 ly cà phê</td>
+                        </tr>
+                        <tr>
+                            <td>Sau 3 tháng</td>
+                            <td class="no-ai">MXH vẫn chết</td>
+                            <td class="has-ai">450+ bài, reach tăng 300%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section section-alt" id="features">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="badge badge-green">Tính Năng</span>
+                <h2 class="h2">AI Viết, AI Đăng, AI Phủ Sóng 13 Nền Tảng Cho Bạn</h2>
+                <p>3 workflow AI hoạt động 24/7. Bạn chỉ việc chốt deal.</p>
+            </div>
+            <div class="features-grid">
+                <div class="card feature-card fade-in">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI Content Factory</h3>
+                    <p>AI tự tạo 3-5 bài/ngày theo 30 phong cách khác nhau. Tự động đăng lên 13 nền tảng. QA AI Agent
+                        kiểm duyệt trước khi đăng.</p>
+                </div>
+                <div class="card feature-card fade-in">
+                    <div class="feature-icon">🏠</div>
+                    <h3>Listing Auto-Post</h3>
+                    <p>Listing mới trên MLS → AI tạo caption hấp dẫn + tối ưu cho từng nền tảng → auto-post ngay lập
+                        tức.</p>
+                </div>
+                <div class="card feature-card fade-in">
+                    <div class="feature-icon">📊</div>
+                    <h3>Market Update</h3>
+                    <p>AI research real-time từ nguồn uy tín → viết phân tích thị trường → đăng mỗi ngày. Bạn trông
+                        như chuyên gia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section" id="how-it-works">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="badge badge-gold">Cách Hoạt Động</span>
+                <h2 class="h2">1 Bài Viết → 13 Nền Tảng → 0 Phút. Mỗi Ngày.</h2>
+                <p>Chỉ 3 bước đơn giản, không cần biết kỹ thuật</p>
+            </div>
+            <div class="steps fade-in">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Chọn Chủ Đề</h3>
+                    <p>Chọn lĩnh vực: mua nhà, bán nhà, đầu tư, tips... hoặc để AI tự chọn theo trend.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>AI Tạo & Kiểm Duyệt</h3>
+                    <p>AI viết content → QA Agent review chất lượng → tối ưu cho từng nền tảng tự động.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Tự Động Đăng</h3>
+                    <p>Auto-post lên 13 MXH theo lịch tối ưu. Bạn không cần làm gì — chỉ chốt deal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section-alt" id="pricing">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="badge badge-gold">🔥 Early Bird — Chỉ 10 Suất</span>
+                <h2 class="h2">Đội Marketing $9.99/Tháng — Hoạt Động 24/7</h2>
+                <p>Giá sẽ tăng dần. Đăng ký càng sớm, giá càng tốt!</p>
+            </div>
+            <!-- Countdown Timer -->
+            <div class="countdown-wrapper fade-in" style="text-align:center;margin-bottom:40px">
+                <p style="color:var(--text-muted);margin-bottom:12px;font-family:var(--font-display);font-weight:600">⏰
+                    Ưu đãi Early Bird kết thúc sau:</p>
+                <div class="countdown" id="countdown"
+                    style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap">
+                    <div class="countdown-item"><span id="cd-days" class="countdown-num">00</span><span
+                            class="countdown-label">Ngày</span></div>
+                    <div class="countdown-item"><span id="cd-hours" class="countdown-num">00</span><span
+                            class="countdown-label">Giờ</span></div>
+                    <div class="countdown-item"><span id="cd-minutes" class="countdown-num">00</span><span
+                            class="countdown-label">Phút</span></div>
+                    <div class="countdown-item"><span id="cd-seconds" class="countdown-num">00</span><span
+                            class="countdown-label">Giây</span></div>
+                </div>
+            </div>
+            <div class="pricing-card card fade-in">
+                <span class="badge badge-green" style="margin-bottom:24px">🥇 10 Khách Đầu Tiên</span>
+                <div class="price-original">$97/tháng</div>
+                <div class="price-current">$9.99</div>
+                <div class="price-period">/tháng — Facebook Pages</div>
+                <ul style="text-align:left;margin:32px 0;display:flex;flex-direction:column;gap:12px">
+                    <li>✅ AI tạo content tự động mỗi ngày</li>
+                    <li>✅ QA AI Agent kiểm duyệt chất lượng</li>
+                    <li>✅ Auto-post lên <strong>Facebook Pages</strong></li>
+                    <li>✅ 30 phong cách content khác nhau</li>
+                    <li>✅ Market update mỗi ngày</li>
+                    <li>✅ Hỗ trợ tiếng Việt + tiếng Anh</li>
+                    <li style="color:var(--accent-gold)">🎁 +$5/bài thêm mỗi ngày</li>
+                </ul>
+                <a href="#signup-form" class="btn btn-gold"
+                    style="width:100%;justify-content:center;font-size:1.1rem">🚀 Bắt
+                    Đầu Ngay — $9.99/tháng</a>
+                <div style="margin-top:24px;padding-top:20px;border-top:1px solid var(--border);text-align:left">
+                    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:8px">📦 <strong>Bundle 3 nền
+                            tảng:</strong> FB Pages + Instagram + TikTok = <strong>$24.99/tháng</strong></p>
+                    <p style="font-size:0.8rem;color:var(--text-muted)">Giá sau Early Bird: $19.99 (50 khách tiếp) →
+                        $97/tháng (giá gốc)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="h2">Câu Hỏi Thường Gặp</h2>
+            </div>
+            <div class="faq-list fade-in">
+                <div class="faq-item">
+                    <div class="faq-question">AI viết content có tốt không?</div>
+                    <div class="faq-answer">Có! AI được train riêng cho bất động sản với 30 phong cách. Mỗi bài đều qua
+                        QA AI Agent kiểm duyệt trước khi đăng — không lo chất lượng.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">13 nền tảng gồm những gì?</div>
+                    <div class="faq-answer">Facebook Page, Instagram, TikTok, YouTube, Twitter/X, LinkedIn, Pinterest,
+                        Google Business, Threads, Bluesky, Snapchat, Reddit, và Telegram.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Tôi có cần biết kỹ thuật không?</div>
+                    <div class="faq-answer">Không. Bạn chỉ cần chọn chủ đề và bật/tắt. Mọi thứ chạy tự động — không cần
+                        biết code, thiết kế, hay marketing.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Content có viết tiếng Việt được không?</div>
+                    <div class="faq-answer">Có! AI viết chuẩn tiếng Việt và tiếng Anh. Đặc biệt tối ưu cho Realtor Việt
+                        tại Mỹ — hiểu văn hóa và cách giao tiếp.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">$9.99 có bị tăng giá không?</div>
+                    <div class="faq-answer">$9.99 chỉ dành cho 10 khách đầu tiên. 50 khách tiếp theo sẽ là $19.99/tháng.
+                        Sau đó về giá gốc $97/tháng. Đăng ký ngay để giữ giá tốt nhất!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee + Trust -->
+    <section class="section section-alt" style="padding:48px 0">
+        <div class="container">
+            <div class="fade-in" style="display:flex;justify-content:center;gap:48px;flex-wrap:wrap;text-align:center">
+                <div style="max-width:200px">
+                    <div style="font-size:2.5rem;margin-bottom:8px">💰</div>
+                    <h4 style="margin-bottom:4px">Hoàn Tiền 100%</h4>
+                    <p style="font-size:0.85rem;color:var(--text-muted)">Không hài lòng trong 7 ngày đầu? Hoàn tiền toàn
+                        bộ, không hỏi lý do.</p>
+                </div>
+                <div style="max-width:200px">
+                    <div style="font-size:2.5rem;margin-bottom:8px">📋</div>
+                    <h4 style="margin-bottom:4px">Không Hợp Đồng</h4>
+                    <p style="font-size:0.85rem;color:var(--text-muted)">Hủy bất cứ lúc nào. Không ràng buộc, không phí
+                        ẩn.</p>
+                </div>
+                <div style="max-width:200px">
+                    <div style="font-size:2.5rem;margin-bottom:8px">💬</div>
+                    <h4 style="margin-bottom:4px">Hỗ Trợ Tiếng Việt</h4>
+                    <p style="font-size:0.85rem;color:var(--text-muted)">Chat, email, Messenger. Đội ngũ hỗ trợ bằng
+                        tiếng Việt 24/7.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA + Signup Form -->
+    <section class="section" id="signup">
+        <div class="container">
+            <div class="cta-section fade-in">
+                <h2 class="h2">Ngừng Viết Bài. Tập Trung Chốt Deal.</h2>
+                <p class="body-lg">Để AI lo content. Bạn lo kiếm tiền. Chỉ $9.99/tháng cho 10 khách đầu.</p>
+                <a href="#signup-form" class="btn btn-gold">🚀 Bắt Đầu Ngay — Chỉ 10 Suất</a>
+            </div>
+            <!-- DeftForm Embed -->
+            <div id="signup-form" class="card fade-in"
+                style="max-width:600px;margin:40px auto 0;padding:40px;text-align:center">
+                <h3 class="h3" style="margin-bottom:8px">📝 Đăng Ký Early Bird</h3>
+                <p style="color:var(--text-muted);margin-bottom:24px">Điền thông tin để giữ suất $9.99. Chúng tôi sẽ
+                    liên hệ trong 24h.</p>
+                <!-- DeftForm Embed - Form ID: pZaeap -->
+                <iframe src="https://share.deftform.com/pZaeap"
+                    style="width:100%;min-height:500px;border:none;border-radius:var(--radius-md)"
+                    title="AutoPostForMe Signup Form"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 AutoPostForMe. AI Đăng Bài Tự Động Cho Realtor.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+    <!-- CX Genie Chatbot Widget -->
+    <script src="https://widget.cxgenie.ai/widget.js" data-aid="6fb5fb6a-9bc0-415f-b294-9034abf6e68a"
+        data-lang="vi"></script>
+</body>
+
+</html>
